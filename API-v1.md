@@ -1,4 +1,4 @@
-# Api methods description
+# API methods description
 
 ### getAccount
 Get information about an account, bound to the *token* provided.
