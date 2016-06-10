@@ -72,7 +72,7 @@ Set *newRole* to an account with *accountId*. Only allowed for users with role *
 
 |Method|Address|
 |------|-------|
-|POST|/api/v\<api_version\>/accounts/\<token\>/updateRole|
+|PUT|/api/v\<api_version\>/accounts/\<token\>/updateRole|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
