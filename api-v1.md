@@ -5,7 +5,7 @@ Get information about an account, bound to the *token* provided.
 
 |Method|Address|
 |------|-------|
-|GET|/api/v\<api_version\>/accounts/|
+|GET|/api/v\<api_version\>/accounts/\<token\>|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
