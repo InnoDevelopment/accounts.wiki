@@ -78,7 +78,7 @@ Set *newRole* to an account with *accountId*. Only allowed for users with role *
 |---|---|---|---|
 |token|string|true|Moderator account token|
 |accountId|string|true|Id of an account to be updated with new role|
-|newRole|string|true|New role to set the account with. Can only be *ghost* or *student*|
+|newRole|string|true|New role to provide the account with. Can only be *ghost* or *student*|
 
 Response:
     
