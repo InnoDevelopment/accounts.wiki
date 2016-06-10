@@ -1,5 +1,5 @@
 Here is the documentation on accounts microservice.
 
-Api versions:
+Available api versions:
 
 * [v1](wiki/api-v1)
