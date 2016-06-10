@@ -68,7 +68,7 @@ Response:
     }
 
 ### updateRole
-Set *newRole* to an account with *accountId*. Only allowed for users with role **moderator** or higher.
+Set new role of an account with *accountId* to *newRole*. Only allowed for users with role **moderator** or higher.
 
 |Method|Address|
 |------|-------|
