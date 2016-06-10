@@ -1,7 +1,7 @@
 # Api methods description
 
 ### getAccount
-Get information about an account, bound to the *token* provided
+Get information about an account, bound to the *token* provided.
 
 |Method|Address|
 |------|-------|
@@ -27,7 +27,7 @@ Response:
     }
 
 ### createAccount
-Create new account
+Create new account.
 
 |Method|Address|
 |------|-------|
@@ -50,7 +50,7 @@ Response:
     }
 
 ### exists
-Check whether an account, bound to the *token* given, exists
+Check whether an account, bound to the *token* given, exists.
 
 |Method|Address|
 |------|-------|
@@ -67,4 +67,44 @@ Response:
         "status": "ok"
     }
 
+### updateRole
+Set *newRole* to an account with *accountId*. Only allowed for users with role **moderator** or higher.
 
+|Method|Address|
+|------|-------|
+|POST|/api/v\<api_version\>/accounts/\<token\>/updateRole|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|token|string|true|Moderator account token|
+|accountId|string|true|Id of an account to be updated with new role|
+|newRole|string|true|New role to set the account with. Can only be *ghost* or *student*|
+
+Response:
+    
+    {
+        "status": "ok"
+    }
+
+### auth
+Authorize the user.
+
+|Method|Address|
+|------|-------|
+|POST|/api/v\<api_version\>/accounts/auth|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|username|string|true|Username of an account|
+|password|string|true|Password of an account|
+
+Response:
+    
+    {
+        "result": {
+        "id": "575b3581aa87dd1cd0e137ab",
+        "token": "cQY85mgmSxZl9G3t1B5ZpbsmWWj0bMxb",
+        "username": "max"
+        },
+        "status": "ok"
+    }
