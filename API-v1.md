@@ -1,7 +1,7 @@
 # API methods description
 
 ### getAccount
-Get information about an account, bound to the *token* provided.
+Get information about the account, bound to the *token* provided.
 
 |Method|Address|
 |------|-------|
@@ -50,7 +50,7 @@ Response:
     }
 
 ### exists
-Check whether an account, bound to the *token* given, exists.
+Check whether the account, bound to the *token* given, exists.
 
 |Method|Address|
 |------|-------|
