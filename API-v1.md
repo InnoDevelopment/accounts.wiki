@@ -31,7 +31,7 @@ List accounts of *ghost* and *student* roles. Only accessible to users with role
 
 |Method|Address|
 |------|-------|
-|GET|/api/v\<api_version\>/accounts/\<token\>/list|
+|GET|/api/v\<api_version\>/accounts/\<token\>/listAccounts|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
