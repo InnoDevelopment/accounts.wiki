@@ -26,6 +26,37 @@ Response:
         "status": "ok"
     }
 
+### listAccounts
+List accounts of *ghost* and *student* roles. Only accessible to users with role **moderator**.
+
+|Method|Address|
+|------|-------|
+|GET|/api/v\<api_version\>/accounts/\<token\>/list|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|token|string|true|Authorization token of a moderator account|
+
+Response:
+    
+       {
+        "result": [
+            {
+                "firstName": null,
+                "id": "575b53fbaa87dd30d6963e5d",
+                "lastName": null,
+                "username": "andr"
+            },
+            {
+                "firstName": null,
+                "id": "575b3581aa87dd1cd0e137ab",
+                "lastName": null,
+                "username": "max"
+            }
+        ],
+        "status": "ok"
+    }
+
 ### createAccount
 Create new account.
 
@@ -68,7 +99,7 @@ Response:
     }
 
 ### updateRole
-Set new role of an account with *accountId* to *newRole*. Only allowed for users with role **moderator** or higher.
+Set new role of an account with *accountId* to *newRole*. Only accessible to users with role **moderator**.
 
 |Method|Address|
 |------|-------|
