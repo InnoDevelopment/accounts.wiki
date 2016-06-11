@@ -45,12 +45,14 @@ Response:
                 "firstName": null,
                 "id": "575b53fbaa87dd30d6963e5d",
                 "lastName": null,
+                "role": "ghost",
                 "username": "andr"
             },
             {
                 "firstName": null,
                 "id": "575b3581aa87dd1cd0e137ab",
                 "lastName": null,
+                "role": "student",
                 "username": "max"
             }
         ],
