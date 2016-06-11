@@ -101,7 +101,7 @@ Response:
     }
 
 ### updateRole
-Set new role of an account with *accountId* to *newRole*. Only accessible to users with role **moderator**.
+Set new role of the account with *accountId* to *newRole*. Only accessible to users with role **moderator**.
 
 |Method|Address|
 |------|-------|
