@@ -5,7 +5,7 @@ Get information about the account, bound to the *token* provided.
 
 |Method|Address|
 |------|-------|
-|GET|/api/v\<api_version\>/accounts/\<token\>|
+|GET|/api/v1/accounts/\<token\>|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
@@ -21,7 +21,8 @@ Response:
             "role": "ghost",
             "studyGroup": null,
             "tgId": null,
-            "username": "max"
+            "username": "max",
+            "id": "575b3581aa87dd1cd0e137ab"
         },
         "status": "ok"
     }
@@ -31,7 +32,7 @@ List accounts of *ghost* and *student* roles. Only accessible to users with role
 
 |Method|Address|
 |------|-------|
-|GET|/api/v\<api_version\>/accounts/\<token\>/listAccounts|
+|GET|/api/v1/accounts/\<token\>/listAccounts|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
@@ -64,7 +65,7 @@ Create new account.
 
 |Method|Address|
 |------|-------|
-|POST|/api/v\<api_version\>/accounts/|
+|POST|/api/v1/accounts/|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
@@ -87,7 +88,7 @@ Check whether the account, bound to the *token* given, exists.
 
 |Method|Address|
 |------|-------|
-|GET|/api/v\<api_version\>/accounts/\<token\>/exists|
+|GET|/api/v1/accounts/\<token\>/exists|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
@@ -105,7 +106,7 @@ Set new role of the account with *accountId* to *newRole*. Only accessible to us
 
 |Method|Address|
 |------|-------|
-|PUT|/api/v\<api_version\>/accounts/\<token\>/updateRole|
+|PUT|/api/v1/accounts/\<token\>/updateRole|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
@@ -124,7 +125,7 @@ Authorize the user.
 
 |Method|Address|
 |------|-------|
-|POST|/api/v\<api_version\>/accounts/auth|
+|POST|/api/v1/accounts/auth|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
