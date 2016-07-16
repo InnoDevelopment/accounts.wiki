@@ -62,6 +62,9 @@ Response:
 
 ### createAccount
 Create new account.
+Restrictions on parameters:
+> username is a string, consisting of [3, 32] alphanumeric characters(English alphabet + numbers) + underscore('_') - case insensitive
+> password is a string, consisting of [8, 64] characters
 
 |Method|Address|
 |------|-------|
