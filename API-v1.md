@@ -138,6 +138,9 @@ Response:
         "result": {
             "id": "575b3581aa87dd1cd0e137ab",
             "token": "cQY85mgmSxZl9G3t1B5ZpbsmWWj0bMxb",
+            "firstName": null,
+            "lastName": null,
+            "role": "moderator", 
             "username": "max"
         },
         "status": "ok"
