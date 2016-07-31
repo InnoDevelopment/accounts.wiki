@@ -78,7 +78,10 @@ Response:
       "result": {
         "id": "575b3581aa87dd1cd0e137ab",
         "token": "cQY85mgmSxZl9G3t1B5ZpbsmWWj0bMxb",
-        "username": "max"
+        "username": "max",
+        "firstName": null,
+        "lastName": null,
+        "role": "ghost"
       },
       "status": "ok"
     }
