@@ -69,7 +69,7 @@ Create new account.
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
-|username|string|true|Account username. Consists of [3, 32] alphanumeric characters(English alphabet + digits) + underscore('_') - case insensitive|
+|username|string|true|Account username. Consists of [3, 16] alphanumeric characters(English alphabet + digits) + underscore('_') - case insensitive|
 |password|string|true|Account password. Consists of [8, 64] characters|
 
 Response:
