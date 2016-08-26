@@ -22,7 +22,8 @@ Response:
             "studyGroup": null,
             "tgId": null,
             "username": "max",
-            "id": "575b3581aa87dd1cd0e137ab"
+            "id": "575b3581aa87dd1cd0e137ab",
+            "email": "max@innopolis.ru"
         },
         "status": "ok"
     }
