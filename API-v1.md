@@ -72,6 +72,10 @@ Create new account.
 |---|---|---|---|
 |username|string|true|Account username. Consists of [3, 16] alphanumeric characters(English alphabet + digits) + underscore('_') - case insensitive|
 |password|string|true|Account password. Consists of [8, 64] characters|
+|firstName|string|true|Person's first name. Consists [1, 35] characters from the following set: letters, ' ', '-'|
+|lastName|string|true|Person's last name. Consists [1, 35] characters from the following set: letters, ' ', '-'|
+|email|string|true|Person's corporate email. Consists of [7, 255] characters|
+|studyGroup|string|false|Person's study group(if present). [3, 10] characters from the following set: letters, '#', '-'|
 
 Response:
     
