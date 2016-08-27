@@ -28,39 +28,6 @@ Response:
         "status": "ok"
     }
 
-### listAccounts
-List accounts of *ghost* and *student* roles. Only accessible to users with role **moderator**.
-
-|Method|Address|
-|------|-------|
-|GET|/api/v1/accounts/\<token\>/listAccounts|
-
-|Parameter|Type|Required|Description|
-|---|---|---|---|
-|token|string|true|Authorization token of a moderator account|
-
-Response:
-    
-       {
-        "result": [
-            {
-                "firstName": null,
-                "id": "575b53fbaa87dd30d6963e5d",
-                "lastName": null,
-                "role": "ghost",
-                "username": "andr"
-            },
-            {
-                "firstName": null,
-                "id": "575b3581aa87dd1cd0e137ab",
-                "lastName": null,
-                "role": "student",
-                "username": "max"
-            }
-        ],
-        "status": "ok"
-    }
-
 ### createAccount
 Create new account.
 
@@ -127,6 +94,62 @@ Set new role of the account with *accountId* to *newRole*. Only accessible to us
 Response:
     
     {
+        "status": "ok"
+    }
+
+### listAccounts
+List accounts of *ghost* and *student* roles. Only accessible to users with role **moderator**.
+
+|Method|Address|
+|------|-------|
+|GET|/api/v1/accounts/\<token\>/listAccounts|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|token|string|true|Authorization token of a moderator account|
+
+Response:
+    
+       {
+        "result": [
+            {
+                "firstName": null,
+                "id": "575b53fbaa87dd30d6963e5d",
+                "lastName": null,
+                "role": "ghost",
+                "username": "andr"
+            },
+            {
+                "firstName": null,
+                "id": "575b3581aa87dd1cd0e137ab",
+                "lastName": null,
+                "role": "student",
+                "username": "max"
+            }
+        ],
+        "status": "ok"
+    }
+
+### getBio
+Get information about user: _firstName, lastName, studyGroup_. _**username** and **id** parameters are mutually exclusive!_
+
+|Method|Address|
+|------|-------|
+|POST|/api/v1/accounts/<token>/getBio|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|id|string|false|id of an account|
+|username|string|false|username of an account|
+
+Response:
+    
+    {
+        "result": {
+            "firstName": "Andrew",
+            "lastName": "Platz",
+            "studyGroup": "BS3#4"
+        },
         "status": "ok"
     }
 
