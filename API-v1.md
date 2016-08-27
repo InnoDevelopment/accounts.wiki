@@ -131,7 +131,7 @@ Response:
     }
 
 ### getBio
-Get information about user: _firstName, lastName, studyGroup_. _**username** and **id** parameters are mutually exclusive!_
+Get information about user: _firstName, lastName, studyGroup_. _**username** and **id** parameters are mutually exclusive!_ Only accessible to users with role moderator and student.
 
 |Method|Address|
 |------|-------|
