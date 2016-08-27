@@ -135,7 +135,7 @@ Get information about user: _firstName, lastName, studyGroup_. _**username** and
 
 |Method|Address|
 |------|-------|
-|POST|/api/v1/accounts/\<token\>/getBio|
+|GET|/api/v1/accounts/\<token\>/getBio|
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
