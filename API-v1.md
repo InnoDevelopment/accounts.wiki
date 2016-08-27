@@ -92,7 +92,7 @@ Response:
     }
 
 ### exists
-Check whether the account, bound to the *token* given, exists.
+Check whether the account with the username OR id given exists. _**username** and **id** parameters are mutually exclusive!_
 
 |Method|Address|
 |------|-------|
@@ -100,7 +100,9 @@ Check whether the account, bound to the *token* given, exists.
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
-|token|string|true|Account token|
+|token|string|true|Authorized user account token|
+|id|string|false|id to check for|
+|username|string|false|username to check for|
 
 Response:
     
