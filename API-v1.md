@@ -170,7 +170,9 @@ Get preferences of a user. Preferences are used to store json-packed custom them
 Response:
     
     {
-        "result": {}, // - if no preferences set; otherwise there will be a json-object, set by updatePreferences
+        "result": {}, // - if no preferences set; 
+                      //  otherwise there will be a json-object, 
+                      //  previously set by updatePreferences method
         "status": "ok"
     }
 
