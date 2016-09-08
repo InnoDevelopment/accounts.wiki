@@ -165,7 +165,7 @@ Get preferences of a user. Preferences are used to store json-packed custom them
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
-|token|string|false|User token|
+|token|string|true|User token|
 
 Response:
     
@@ -185,7 +185,7 @@ Update preferences of a user. Preferences are used to store json-packed custom t
 
 |Parameter|Type|Required|Description|
 |---|---|---|---|
-|token|string|false|User token|
+|token|string|true|User token|
 
 Response:
     
