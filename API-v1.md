@@ -131,7 +131,7 @@ Response:
     }
 
 ### getBio
-Get information about user: _firstName, lastName, studyGroup_. _**username** and **id** parameters are mutually exclusive!_ Only accessible to users with role moderator and student.
+Get information about user: _firstName, lastName, studyGroup, id, username, role_. _**username** and **id** parameters are mutually exclusive!_ Only accessible to users with role moderator and student.
 
 |Method|Address|
 |------|-------|
@@ -149,7 +149,45 @@ Response:
             "firstName": "Andrew",
             "lastName": "Platz",
             "studyGroup": "BS3#4"
+            "username": "somebody",
+            "id": "575b3581aa87dd1cd0e137ab",
+            "role": "student"
         },
+        "status": "ok"
+    }
+
+### getPreferences
+Get preferences of a user. Preferences are used to store json-packed custom themes of users.
+
+|Method|Address|
+|------|-------|
+|GET|/api/v1/accounts/\<token\>/getPreferences|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|token|string|false|User token|
+
+Response:
+    
+    {
+        "result": {}, // - if no preferences set; otherwise there will be a json-object, set by updatePreferences
+        "status": "ok"
+    }
+
+### updatePreferences
+Update preferences of a user. Preferences are used to store json-packed custom themes of users.
+
+|Method|Address|
+|------|-------|
+|PUT|/api/v1/accounts/\<token\>/updatePreferences|
+
+|Parameter|Type|Required|Description|
+|---|---|---|---|
+|token|string|false|User token|
+
+Response:
+    
+    {
         "status": "ok"
     }
 
