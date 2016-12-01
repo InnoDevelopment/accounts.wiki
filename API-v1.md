@@ -186,6 +186,7 @@ Update preferences of a user. Preferences are used to store json-packed custom t
 |Parameter|Type|Required|Description|
 |---|---|---|---|
 |token|string|true|User token|
+|preferences|string|true|String representation of preferences object|
 
 Response:
     
